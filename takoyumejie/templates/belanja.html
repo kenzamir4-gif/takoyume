@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belanja</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header><h1>BELANJA BAHAN</h1></header>
+    <div class="container">
+        <a href="/" style="display:inline-block; margin-bottom:20px; color:#555;">⬅ Kembali ke Menu</a>
+        
+        <div class="pos-layout">
+            <div id="product-list" class="product-grid"></div>
+            
+            <div class="cart-section">
+                <h3>DAFTAR BELANJA</h3>
+                <div class="form-group"><input type="date" id="dateInput"></div>
+                <div class="form-group">
+                    <select id="catTime">
+                        <option value="Before Close">Sebelum Tutup</option>
+                        <option value="After Close">Sesudah Tutup</option>
+                    </select>
+                </div>
+                
+                <div id="cart-items"></div>
+                <h2 style="text-align:right; margin:15px 0;">Total: <span id="total-display">Rp 0</span></h2>
+                
+                <div class="form-group">
+                    <select id="paymentMethod">
+                        <option value="Cash">Tunai</option>
+                        <option value="Transfer">Transfer</option>
+                    </select>
+                </div>
+                <button class="btn-checkout" onclick="checkout('expense')">SIMPAN DATA</button>
+            </div>
+        </div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

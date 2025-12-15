@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Laporan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* === GAYA DESAIN (SAMA KAYAK INDEX) === */
+        :root { --primary: #ff4757; --secondary: #2ed573; --accent: #3742fa; --dark: #2f3542; --gray: #f1f2f6; --white: #ffffff; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--gray); margin: 0; color: var(--dark); }
+        a { text-decoration: none; }
+        
+        header { background: var(--white); padding: 20px; text-align: center; border-radius: 0 0 30px 30px; margin-bottom: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        h1 { margin: 0; font-size: 1.8rem; font-weight: 800; color: var(--primary); letter-spacing: 2px; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        .btn-back { display: inline-flex; align-items: center; gap: 10px; background: var(--white); color: var(--dark); padding: 12px 25px; border-radius: 50px; font-weight: 600; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 25px; transition: 0.3s; }
+        .btn-back:hover { transform: translateX(-5px); color: var(--primary); }
+        .icon-sm { width: 20px; height: 20px; fill: currentColor; }
+
+        .main-menu { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; }
+        .menu-card { background: var(--white); width: 220px; height: 220px; border-radius: 30px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--dark); box-shadow: 0 10px 20px rgba(0,0,0,0.05); transition: all 0.3s; border: 3px solid transparent; }
+        .menu-card span { margin-top: 20px; font-weight: 800; font-size: 1.1rem; text-align: center; }
+        .icon-lg { width: 80px; height: 80px; fill: currentColor; }
+
+        .menu-card.kasir { color: var(--primary); } .menu-card.kasir:hover { transform: translateY(-10px); border-color: var(--primary); background: #fff0f1; }
+        .menu-card.belanja { color: var(--secondary); } .menu-card.belanja:hover { transform: translateY(-10px); border-color: var(--secondary); background: #f0fff4; }
+        .menu-card.laporan { color: var(--accent); } .menu-card.laporan:hover { transform: translateY(-10px); border-color: var(--accent); background: #f0f2ff; }
+
+        @media (max-width: 600px) { .menu-card { width: 100%; height: 100px; flex-direction: row; gap: 20px; justify-content: start; padding-left: 30px; } .icon-lg { width: 40px; height: 40px; } .menu-card span { margin-top: 0; } }
+    </style>
+</head>
+<body>
+    <header><h1>MENU LAPORAN</h1></header>
+    
+    <div class="container">
+        <a href="index.html" class="btn-back">
+            <svg class="icon-sm" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            KEMBALI
+        </a>
+
+        <div class="main-menu">
+            <a href="Rpemesanan.html" class="menu-card kasir">
+                <svg class="icon-lg" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                <span>RIWAYAT ORDER</span>
+            </a>
+
+            <a href="Rbelanja.html" class="menu-card belanja">
+                <svg class="icon-lg" viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+                <span>RIWAYAT BELANJA</span>
+            </a>
+
+            <a href="keuangan.html" class="menu-card laporan">
+                <svg class="icon-lg" viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+                <span>KEUANGAN</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        if(typeof menuItems === 'undefined') { const s = document.createElement('script'); s.src = 'script.js'; document.body.appendChild(s); }
+    </script>
+</body>
+</html>

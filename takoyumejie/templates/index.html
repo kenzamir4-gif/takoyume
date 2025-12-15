@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takoyumejie Backend</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="manifest" href="/static/manifest.json">
+</head>
+<body>
+    <button id="stickyNotif" class="sticky-notif">🔕 Notif Mati</button>
+
+    <header>
+        <h1>TAKOYUMEJIE</h1>
+        <div class="subtitle">BACKEND SYSTEM V2.0</div>
+    </header>
+
+    <div class="container">
+        <h3 style="color:#888; text-align:center;">DATA & LAPORAN</h3>
+        <div class="menu-grid">
+            <a href="/Rpemesanan" class="menu-card order">
+                <span style="font-size:2rem;">📄</span>
+                <h3>RIWAYAT PEMESANAN</h3>
+            </a>
+            <a href="/Rbelanja" class="menu-card expense">
+                <span style="font-size:2rem;">🛒</span>
+                <h3>RIWAYAT BELANJA</h3>
+            </a>
+            <a href="/keuangan" class="menu-card finance">
+                <span style="font-size:2rem;">💰</span>
+                <h3>DATA KEUANGAN</h3>
+            </a>
+        </div>
+
+        <h3 style="color:#888; text-align:center; margin-top:40px;">INPUT BARU</h3>
+        <div class="fab-container">
+            <a href="/kasir" class="fab kasir">M</a>
+            <a href="/belanja" class="fab belanja">H</a>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        if('serviceWorker' in navigator) navigator.serviceWorker.register('/static/sw.js');
+    </script>
+</body>
+</html>
